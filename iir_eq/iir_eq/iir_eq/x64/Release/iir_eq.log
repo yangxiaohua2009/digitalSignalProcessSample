@@ -1,0 +1,11 @@
+﻿  drc.c
+  iir_filter.c
+D:\codeql-home\DigitalSignalPorcess\iir_eq\iir_eq\iir_filter.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  files.cpp
+iir_filter.obj : error LNK2001: 无法解析的外部符号 read_pcm_file
+    已定义且可能匹配的符号上的提示:
+      "float * __cdecl read_pcm_file(char const *,int *,int)" (?read_pcm_file@@YAPEAMPEBDPEAHH@Z)
+iir_filter.obj : error LNK2001: 无法解析的外部符号 write_pcm_file
+    已定义且可能匹配的符号上的提示:
+      "int __cdecl write_pcm_file(char const *,float *,int)" (?write_pcm_file@@YAHPEBDPEAMH@Z)
+D:\codeql-home\DigitalSignalPorcess\iir_eq\iir_eq\x64\Release\iir_eq.exe : fatal error LNK1120: 2 个无法解析的外部命令
